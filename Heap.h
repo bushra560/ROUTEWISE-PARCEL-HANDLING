@@ -1,6 +1,5 @@
 //Declares the Max Heap class for urgent deliveries. It defines functions for inserting and removing urgent parcels.
-git add Delivery/Queue.h
-git commit -m "Create normal delivery queue"
+
 #ifndef HEAP_H
 #define HEAP_H
 
