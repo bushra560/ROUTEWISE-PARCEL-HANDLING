@@ -780,6 +780,7 @@ HashTable::~HashTable()
     count = 0;
 }
 
+// Computes a polynomial rolling hash (base 31) modulo table capacity to map a tracking ID to an initial bucket index.
 int HashTable::hashFunction(string key) const
 {
     int sum = 0;
@@ -792,6 +793,7 @@ int HashTable::hashFunction(string key) const
     return sum;
 }
 
+// Inserts a Parcel pointer using linear probing on collisions, rejecting full tables or duplicate tracking IDs.
 bool HashTable::insert(Parcel* p)
 {
     if (count == capacity)
@@ -821,6 +823,7 @@ bool HashTable::insert(Parcel* p)
     return true;
 }
 
+// Probes slots linearly starting from the hashed index up to table capacity to locate the requested tracking ID.
 Parcel* HashTable::search(string id) const
 {
     int index = hashFunction(id);
