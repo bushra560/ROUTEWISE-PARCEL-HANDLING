@@ -885,6 +885,7 @@ ParcelManager::~ParcelManager()
     count = 0;
 }
 
+// Creates a new Parcel and appends a node to the ParcelManager linked list after checking duplicate tracking IDs.
 Parcel* ParcelManager::registerParcel(string id, int customerID, string source,
     string destination, float weight, int priority)
 {
@@ -925,7 +926,7 @@ Parcel* ParcelManager::registerParcel(string id, int customerID, string source,
     cout << "PARCEL REGISTERED SUCCESSFULLY!" << endl;
     return p;
 }
-
+// Traverses the ParcelManager linked list sequentially to find and return the matching Parcel pointer, or NULL if absent.
 Parcel* ParcelManager::searchParcel(string id) const
 {
     Node* temp = head;
@@ -942,6 +943,7 @@ Parcel* ParcelManager::searchParcel(string id) const
     return NULL;
 }
 
+// Prints details for every registered parcel in the linked list, or a message when no parcels are stored.
 void ParcelManager::displayParcels() const
 {
     if (isEmpty())
