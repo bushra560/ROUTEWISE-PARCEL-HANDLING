@@ -13,6 +13,30 @@ RouteWise is a C++ courier management system developed for the CL2001 Data Struc
 - BFS, DFS, Dijkstra's shortest path, and Prim's MST
 - BST and AVL tree operations
 
+## Time Complexity
+
+| Data Structure / Operation | Time Complexity |
+|----------------------------|-----------------|
+| Customer Search (Linked List) | O(n) |
+| Parcel Registration | O(n) |
+| BST Search / Insert (Average) | O(log n) |
+| BST Search / Insert (Worst) | O(n) |
+| AVL Search / Insert | O(log n) |
+| Hash Table Search (Average) | O(1) |
+| Hash Table Search (Worst) | O(n) |
+| Max Heap Insert / Remove | O(log n) |
+| Queue Insert / Remove | O(1) |
+| Stack Push / Pop | O(1) |
+| Delivery History Insert | O(1) |
+| Delivery History Search / Remove | O(n) |
+| BFS | O(V + E) |
+| DFS (Adjacency Matrix) | O(V²) |
+| Reachability (BFS) | O(V + E) |
+| Dijkstra's Algorithm | O(V² + E) |
+| Prim's MST | O(V² + E) |
+
+**Note:** `n` represents the number of elements, `V` represents the number of vertices, and `E` represents the number of edges. Actual performance may vary depending on the data and implementation.
+
 ## Data Structures
 Linked List, BST, AVL Tree, Hash Table, Queue, Max Heap, Stack, Doubly Linked List, and Graph.
 
