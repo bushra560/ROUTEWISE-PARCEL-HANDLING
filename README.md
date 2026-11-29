@@ -2,7 +2,13 @@
 # RouteWise – Smart Delivery and Route System
 
 RouteWise is a C++ courier management system developed for the CL2001 Data Structures Lab project. It manages customers, parcels, delivery requests, tracking, and city routes using different data structures and algorithms.
+## Project Overview
 
+RouteWise is designed to make courier and delivery management easier by organizing customers, parcels, delivery requests, and city routes in one system.
+
+The system manages normal and urgent deliveries separately. Normal parcels are processed in FIFO order, while urgent parcels are handled according to their priority. It also provides parcel tracking, delivery history, and undo operations.
+
+RouteWise uses various data structures and algorithms to manage records efficiently and find routes between cities. It demonstrates the practical application of data structures such as linked lists, queues, heaps, trees, hash tables, stacks, and graphs. 
 ## Features
 - Customer and parcel management
 - Parcel tracking using a hash table
